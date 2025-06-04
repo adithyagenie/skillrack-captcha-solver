@@ -12,15 +12,16 @@
 // @author       adithyagenie
 // @license      AGPL-3.0-or-later
 // @include      /https:\/\/(www\.)?skillrack\.com\/faces\/candidate\/(codeprogram|tutorprogram|codeprogramgroup)\.xhtml/
-// @require      https://cdn.jsdelivr.net/npm/tesseract.js@5.1.0/dist/tesseract.min.js
+// @require      https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/tesseract.min.js
 // ==/UserScript==
 
 const USERNAME = "";
-const TUTOR = /https:\/\/(www.)?skillrack\.com\/faces\/candidate\/tutorprogram\.xhtml/gi;
+const TUTOR =
+  /https:\/\/(www.)?skillrack\.com\/faces\/candidate\/tutorprogram\.xhtml/gi;
 const ERROR = "ui-growl-item";
-const TUTOR_IMG = "j_id_5o";
-const NON_TUTOR_IMG = "j_id_6x";
-const BACK_BTN = "j_id_5s";
+const TUTOR_IMG = "j_id_5s";
+const NON_TUTOR_IMG = "j_id_76";
+const BACK_BTN = "j_id_63";
 const CAPTCHA_ID = "capval";
 const PROCEED_BTN_ID = "proceedbtn";
 
