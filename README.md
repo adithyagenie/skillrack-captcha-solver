@@ -28,3 +28,10 @@ change the first line (by visiting the greasemonkey/tampermonkey dashboard) as
 const USERNAME = "abcd123+21@xyz";
 ```
 and save the script.
+
+
+## Contributing
+
+This project is **not** actively maintained since I do not possess a Skillrack account anymore. I ocassionally do bump dependencies alone - but that's about it.
+
+PRs are welcome if any bugs need fixing or Skillrack changes the captcha format!
