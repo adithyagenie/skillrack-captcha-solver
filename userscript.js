@@ -7,12 +7,12 @@
 // ==UserScript==
 // @name         Skillrack Captcha Solver
 // @namespace    https://github.com/adithyagenie/skillrack-captcha-solver
-// @version      0.7
+// @version      0.7.1
 // @description  Solves math captcha in SkillRack using Tesseract.js
 // @author       adithyagenie
 // @license      AGPL-3.0-or-later
 // @include      /https:\/\/(www\.)?skillrack\.com\/faces\/candidate\/(codeprogram|tutorprogram|codeprogramgroup)\.xhtml/
-// @require      https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/tesseract.min.js
+// @require      https://cdn.jsdelivr.net/npm/tesseract.js@7.0.0/dist/tesseract.min.js
 // ==/UserScript==
 
 const USERNAME = "";
